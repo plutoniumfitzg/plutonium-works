@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Not found · Plutonium F</title>
 <style>
-body{margin:0;background:#fff;color:#0a0a0a;font:17px/1.55 "Helvetica Neue",Arial,sans-serif}
+body{margin:0;background:#fff;color:#0a0a0a;font:15px/1.6 "Paper Mono",ui-monospace,Menlo,monospace}
 .band{height:9px;background:repeating-linear-gradient(45deg,#000 0 1px,transparent 1px 5px)}
 main{max-width:1120px;margin:0 auto;padding:120px clamp(20px,5vw,56px)}
-h1{font-weight:400;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 28px}
-a{color:inherit;font-family:ui-monospace,Menlo,monospace;font-size:13px}
+h1{font-weight:300;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em;margin:0 0 28px}
+a{color:inherit;font-size:13px}
 </style>
 </head>
 <body>
@@ -21,7 +21,11 @@ a{color:inherit;font-family:ui-monospace,Menlo,monospace;font-size:13px}
 <script>
 // Works both at the github.io project address and later at the custom domain.
 var p = location.pathname.split('/')[1];
-if (location.hostname.endsWith('github.io') && p) document.getElementById('home').href = '/' + p + '/';
+var root = (location.hostname.endsWith('github.io') && p) ? '/' + p + '/' : '/';
+document.getElementById('home').href = root;
+var st = document.createElement('style');
+st.textContent = '@font-face{font-family:"Paper Mono";src:url("' + root + 'fonts/PaperMono-var.woff2") format("woff2");font-weight:100 800}';
+document.head.appendChild(st);
 </script>
 </body>
 </html>

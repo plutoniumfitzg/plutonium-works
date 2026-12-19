@@ -24,9 +24,8 @@ def page(path, title, body, nav=None, desc="Plutonium F. Objects, materials and 
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
 <link rel="icon" href="{up}img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="{up}fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{up}fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}css/site.css">
+<link rel="preload" href="{up}fonts/PaperMono-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{up}css/site.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
