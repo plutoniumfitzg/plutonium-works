@@ -9,7 +9,7 @@ TODO = lambda s: f'<span class="todo">[{s}]</span>'
 
 
 def page(path, title, body, nav=None, desc="Plutonium F. Objects, materials and patterns, read as signs."):
-    depth = path.count("/")
+    depth = len(path.split("/")) if path else 0
     up = "../" * depth
     full_title = "Plutonium F" if title is None else f"{title} · Plutonium F"
     cur = lambda n: ' aria-current="page"' if nav == n else ""
