@@ -25,7 +25,7 @@ def page(path, title, body, nav=None, desc="Plutonium F. Objects, materials and 
 <meta property="og:type" content="website">
 <link rel="icon" href="{up}img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{up}fonts/PaperMono-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}css/site.css?v=2">
+<link rel="stylesheet" href="{up}css/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -103,7 +103,7 @@ page("", None, home, nav="works")
 def work(slug, no, title, label_rows, note, n_plates, prev=None, nxt=None):
     plates = "\n".join(
         f"""    <figure>
-      <img src="../../img/placeholder.svg" alt="Image to come" width="1600" height="2000" loading="{'eager' if i == 1 else 'lazy'}">
+      <div class="ph-img"><img src="../../img/placeholder.svg" alt="" width="1600" height="2000" loading="{'eager' if i == 1 else 'lazy'}"><span>Image to come</span></div>
       <figcaption>{no} &middot; view {i} &middot; {TODO('caption')}</figcaption>
     </figure>""" for i in range(1, n_plates + 1))
     dl = "\n".join(f"      <dt>{k}</dt><dd>{v}</dd>" for k, v in label_rows)
