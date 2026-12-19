@@ -210,7 +210,7 @@ def receipt(items):
 <div class="r"><span>Visit</span><span id="vt">&nbsp;</span></div>
 <div class="r"><span>Page</span><span id="vp">&nbsp;</span></div>
 <div class="r"><span>Items listed</span><span>{items}</span></div><hr>
-<div class="r"><span>&copy; 2026</span><span>No refunds on meaning</span></div>
+<div class="r"><span>&copy; 2026</span><span>Kept on record</span></div>
 <svg id="bc" aria-hidden="true" preserveAspectRatio="none"></svg>
 </footer>
 </div>"""
