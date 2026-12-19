@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Computationally Infeasible · Mockup · Plutonium F</title>
+<link rel="preload" href="../assets/PaperMono-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Paper Mono";src:url("../assets/PaperMono-var.woff2") format("woff2");font-weight:100 800;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#0a0a0a;font:400 15px/1.6 "Paper Mono",ui-monospace,Menlo,monospace;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:1px solid #0a0a0a;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.grey{color:#6b6b68}
+.ph{color:#9a9a96}
+.mock{background:#f2f2f0;font-size:12px;color:#55554f;padding:8px 0}
+.mock .wrap{display:flex;flex-wrap:wrap;gap:4px 18px}
+.mock b{font-weight:600;color:#0a0a0a}
+.mock a[aria-current]{color:#0a0a0a;text-decoration:underline;text-underline-offset:3px}
+.redacted{display:inline-block;height:1.25em;width:var(--w,15ch);vertical-align:-.25em;
+  background:url("../assets/pattern-black.png") 0 0/220px 220px;box-shadow:inset 0 0 0 1px #0a0a0a}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 20px;font-size:11px;color:#6b6b68;padding:14px 0 10px;border-bottom:3px double #0a0a0a}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0}
+.name{font-weight:600}
+.nav{display:flex;gap:22px}
+.nav a[aria-current]{text-decoration:underline;text-underline-offset:3px}
+main{padding:clamp(48px,9vw,104px) 0 80px}
+.lede{font-weight:300;font-size:clamp(22px,3vw,30px);line-height:1.3;max-width:30ch;margin:0 0 clamp(48px,7vw,80px)}
+.sec{font-size:11px;letter-spacing:.06em;margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid #0a0a0a;padding:12px 12px;text-align:left;vertical-align:middle}
+th{font-weight:400;font-size:10.5px;color:#6b6b68;letter-spacing:.04em;padding:6px 12px}
+th b{color:#0a0a0a;font-weight:500;margin-right:4px}
+tr.w{position:relative;cursor:pointer}
+tr.w td:nth-child(2) a{font-size:16px}
+tr.w:hover td{background:#fafaf8}
+td.s{position:relative}
+.stamp{position:absolute;right:8px;top:50%;transform:translateY(-50%) rotate(-7deg) scale(1.25);opacity:0;pointer-events:none;
+ border:2px solid #0a0a0a;border-radius:3px;padding:1px 8px;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap;background:#fff;
+ transition:opacity .12s,transform .12s}
+tr.w:hover .stamp,tr.w:focus-within .stamp{opacity:.9;transform:translateY(-50%) rotate(-7deg) scale(1)}
+.receipt{margin:72px 0 48px auto;width:min(100%,300px);font-size:11.5px;line-height:1.55;border-top:1px dashed #0a0a0a;padding-top:14px}
+.receipt .r{display:flex;justify-content:space-between;gap:12px}
+.receipt hr{border:0;border-top:1px dashed #0a0a0a;margin:10px 0}
+.receipt svg{display:block;width:100%;height:44px;margin-top:10px}
+.receipt .c{text-align:center}
+/* work page */
+.no{font-size:13px;margin:0 0 16px}
+h1{font-weight:300;font-size:clamp(30px,5.4vw,58px);line-height:1.05;letter-spacing:-.03em;margin:0 0 clamp(36px,6vw,64px);max-width:18ch}
+.wb{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(28px,5vw,72px);align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #0a0a0a;border-left:1px solid #0a0a0a}
+.form div{border-right:1px solid #0a0a0a;border-bottom:1px solid #0a0a0a;padding:6px 10px 10px}
+.form div.full{grid-column:1/-1}
+.form small{display:block;font-size:10px;color:#6b6b68;letter-spacing:.04em}
+@media (max-width:760px){
+ table,tbody,tr,td{display:block}thead{display:none}
+ tr.w,tr.f{border:1px solid #0a0a0a;margin-bottom:-1px;padding:6px 0}
+ td{border:0;padding:4px 12px}
+ td::before{content:attr(data-l);display:inline-block;width:6.5rem;font-size:10.5px;color:#6b6b68}
+ .stamp{right:12px}
+ .wb{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="mock"><div class="wrap"><b>Mockup</b><a href="../envelope/work.html">1 The envelope</a> <a href="../document/work.html" aria-current="page">2 The document</a> <a href="../inventory/work.html">3 The inventory</a><span>&middot;</span><a href="./">See home</a></div></div>
+<div class="wrap">
+<div class="top"><span>Form PF/W-1 &middot; Register of works</span><span>Ref. <b>PF/2026/001</b> &middot; Page 1 of 1</span></div>
+<header class="head"><a class="name" href="./">Plutonium F</a>
+<nav class="nav"><a href="./" aria-current="page">Works</a><a href="#">About</a></nav></header>
+<main><p class="no">PF-2026-001</p><h1>Computationally Infeasible</h1>
+<div class="wb"><img src="../assets/placeholder.svg" alt="Image to come" width="1600" height="2000">
+<div><p class="sec">SECTION B &middot; PARTICULARS</p><div class="form"><div><small>1. Number</small>PF-2026-001</div><div><small>2. Year</small>2026</div><div class=full><small>3. Medium</small><span class="ph">[medium]</span></div><div><small>4. Dimensions</small><span class="ph">[dimensions]</span></div><div><small>5. Edition</small>1/1</div><div class=full><small>6. Token</small><span class="ph">[token link]</span></div></div></div></div></main>
+<footer class="receipt" aria-label="Receipt">
+<div class="c">PLUTONIUM F<br>MUMBAI, INDIA</div><hr>
+<div class="r"><span>Visit</span><span id="vt">&nbsp;</span></div>
+<div class="r"><span>Page</span><span id="vp">&nbsp;</span></div>
+<div class="r"><span>Items listed</span><span>1</span></div><hr>
+<div class="r"><span>&copy; 2026</span><span>No refunds on meaning</span></div>
+<svg id="bc" aria-hidden="true" preserveAspectRatio="none"></svg>
+</footer>
+</div>
+<script>
+{
+const d=new Date(),p=n=>String(n).padStart(2,'0');
+const ds=p(d.getDate())+'.'+p(d.getMonth()+1)+'.'+d.getFullYear();
+const vt=document.getElementById('vt');if(vt)vt.textContent=ds+' '+p(d.getHours())+':'+p(d.getMinutes());
+const path=location.pathname.replace(/\/+$/,'/').split('/').filter(Boolean).slice(-2).join('/')||'home';
+const vp=document.getElementById('vp');if(vp)vp.textContent=path;
+const mon=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][d.getMonth()];
+document.querySelectorAll('.stamp').forEach(s=>s.textContent='SEEN '+p(d.getDate())+' '+mon+' '+d.getFullYear());
+const bc=document.getElementById('bc');
+if(bc){let x=0,out='';const s='*'+location.pathname+'*';
+ for(const ch of s){let c=ch.charCodeAt(0);for(let i=0;i<7;i++){const w=1+((c>>i)&1)*2;if(i%2===0)out+=`<rect x="${x}" y="0" width="${w}" height="40"/>`;x+=w}x+=2}
+ bc.setAttribute('viewBox',`0 0 ${x} 40`);bc.innerHTML=out}
+document.querySelectorAll('tr.w').forEach(r=>r.addEventListener('click',e=>{if(e.target.tagName!=='A')location.href=r.dataset.href}));
+}
+</script>
+</body>
+</html>
